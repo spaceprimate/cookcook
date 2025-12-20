@@ -46,7 +46,7 @@ const InstructionsColumn: React.FC<InstructionsColumnProps> = ({ recipeId, initi
           placeholder="Enter instructions..."
         />
       ) : (
-        <div className="border rounded p-2 flex-grow-1" style={{ minHeight: '100px' }}>
+        <div className="border rounded p-2 flex-grow-1" style={{ minHeight: '100px', whiteSpace: 'pre-wrap' }}>
           {value || <span className="text-muted">Click edit to add instructions</span>}
         </div>
       )}
