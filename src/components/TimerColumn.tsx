@@ -111,7 +111,7 @@ const TimerColumn: React.FC = () => {
               Reset
             </Button>
           )}
-          {!isRunning && timeLeft !== null && timeLeft > 0 && (
+          {!isRunning && timeLeft !== null  && (
             <Button
               variant="warning"
               size="sm"

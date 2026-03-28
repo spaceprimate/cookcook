@@ -1,5 +1,6 @@
 import React from 'react';
 import { Row, Col, Card } from 'react-bootstrap';
+import RecipeTitle from './RecipeTitle';
 import IngredientsColumn from './IngredientsColumn';
 import InstructionsColumn from './InstructionsColumn';
 import TimerColumn from './TimerColumn';
@@ -12,6 +13,7 @@ interface RecipeRowProps {
 const RecipeRow: React.FC<RecipeRowProps> = ({ recipe }) => {
   return (
     <Card className="mb-3">
+      <RecipeTitle recipeId={recipe.id} initialValue={recipe.title} />
       <Card.Body>
         <Row>
           <Col md={4}>
